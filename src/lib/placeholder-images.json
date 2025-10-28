@@ -1,3 +1,58 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "tech-1",
+      "description": "A pair of modern wireless headphones on a clean background.",
+      "imageUrl": "https://images.unsplash.com/photo-1612465289702-7c84b5258fde?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHx3aXJlbGVzcyUyMGhlYWRwaG9uZXN8ZW58MHx8fHwxNzYxNTQ5OTg5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "wireless headphones"
+    },
+    {
+      "id": "tech-2",
+      "description": "A sleek smartwatch displaying a vibrant clock face.",
+      "imageUrl": "https://images.unsplash.com/photo-1553545204-4f7d339aa06a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxzbWFydHdhdGNofGVufDB8fHx8MTc2MTU0Njk1Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "smartwatch"
+    },
+    {
+      "id": "tech-3",
+      "description": "A portable bluetooth speaker on a wooden table.",
+      "imageUrl": "https://images.unsplash.com/photo-1589003077984-894e133dabab?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxibHVldG9vdGglMjBzcGVha2VyfGVufDB8fHx8MTc2MTU0Njg5Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "bluetooth speaker"
+    },
+    {
+      "id": "home-1",
+      "description": "A minimalist coffee maker brewing coffee.",
+      "imageUrl": "https://images.unsplash.com/photo-1458060390477-1b8bc1cfe017?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxjb2ZmZWUlMjBtYWtlcnxlbnwwfHx8fDE3NjE2MDk1NjJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "coffee maker"
+    },
+    {
+      "id": "home-2",
+      "description": "A robotic vacuum cleaner on a hardwood floor.",
+      "imageUrl": "https://images.unsplash.com/photo-1757478558169-f09b4bd3918a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxyb2JvdGljJTIwdmFjdXVtfGVufDB8fHx8MTc2MTU2MTAyOXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "robotic vacuum"
+    },
+    {
+      "id": "home-3",
+      "description": "An air purifier in a modern living room setting.",
+      "imageUrl": "https://images.unsplash.com/photo-1662454378069-fb8a9c6c0c88?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8YWlyJTIwcHVyaWZpZXJ8ZW58MHx8fHwxNzYxNTU3Njc3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "air purifier"
+    },
+    {
+      "id": "fitness-1",
+      "description": "A set of adjustable dumbbells.",
+      "imageUrl": "https://images.unsplash.com/photo-1621711620494-68a9241291df?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxhZGp1c3RhYmxlJTIwZHVtYmJlbGxzfGVufDB8fHx8MTc2MTU4MjgzOHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "adjustable dumbbells"
+    },
+    {
+      "id": "fitness-2",
+      "description": "A high-quality yoga mat rolled up.",
+      "imageUrl": "https://images.unsplash.com/photo-1646239646963-b0b9be56d6b5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx5b2dhJTIwbWF0fGVufDB8fHx8MTc2MTU5OTU5OHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "yoga mat"
+    },
+    {
+      "id": "fitness-3",
+      "description": "A fitness tracker worn on a wrist during a run.",
+      "imageUrl": "https://images.unsplash.com/photo-1665860455423-166cab57c383?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxmaXRuZXNzJTIwdHJhY2tlcnxlbnwwfHx8fDE3NjE1NzkwMTN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "fitness tracker"
+    }
+  ]
 }
