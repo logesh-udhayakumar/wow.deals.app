@@ -6,7 +6,7 @@ import { cn } from '@/lib/utils';
 import { Globe } from 'lucide-react';
 
 const PlatformLogo = ({ platform }: { platform: Product['platform'] }) => {
-  if (platform === 'Amazon') {
+  if (platform === 'Amazon') { 
     return <Image src="/amazon.svg" alt="Amazon Logo" width={24} height={24} />;
   }
   if (platform === 'Flipkart') {
