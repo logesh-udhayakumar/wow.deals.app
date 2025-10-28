@@ -5,11 +5,6 @@ import { Card, CardContent, CardFooter, CardHeader, CardTitle } from '@/componen
 import { cn } from '@/lib/utils';
 import { Globe } from 'lucide-react';
 
-type ProductCardProps = {
-  product: Product;
-  className?: string;
-};
-
 const PlatformLogo = ({ platform }: { platform: Product['platform'] }) => {
   if (platform === 'Amazon') {
     return <Image src="/amazon.svg" alt="Amazon Logo" width={24} height={24} />;
@@ -20,9 +15,19 @@ const PlatformLogo = ({ platform }: { platform: Product['platform'] }) => {
   return <Globe className="h-6 w-6 text-muted-foreground" />;
 };
 
+type ProductCardProps = {
+  product: Product;
+  className?: string;
+};
+
 export function ProductCard({ product, className }: ProductCardProps) {
+  const formattedPrice = new Intl.NumberFormat('en-IN', {
+    style: 'currency',
+    currency: 'INR',
+  }).format(product.price);
+
   return (
-    <Card className={cn('overflow-hidden shadow-lg hover:shadow-xl transition-shadow duration-300', className)}>
+    <Card className={cn('overflow-hidden shadow-lg hover:shadow-xl transition-all duration-300 hover:scale-105', className)}>
       <CardHeader className="p-0">
         <Image
           src={product.imageUrl}
@@ -43,12 +48,12 @@ export function ProductCard({ product, className }: ProductCardProps) {
           </div>
         </div>
         <p className="text-muted-foreground text-sm mb-4 h-20 overflow-hidden">{product.description}</p>
-        <p className="text-2xl font-bold text-primary">${product.price.toFixed(2)}</p>
+        <p className="text-2xl font-bold text-primary">{formattedPrice}</p>
       </CardContent>
       <CardFooter className="p-4 bg-gray-50 dark:bg-gray-800">
         <Button asChild className="w-full">
           <a href={product.affiliateLink} target="_blank" rel="noopener noreferrer">
-            View on {product.platform}
+            Buy now
           </a>
         </Button>
       </CardFooter>
