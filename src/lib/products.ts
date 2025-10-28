@@ -21,6 +21,7 @@ export const products: Product[] = [
     ...getImage('tech-1'),
     category: 'Tech',
     price: 149.99,
+    platform: 'Amazon',
   },
   {
     id: '2',
@@ -30,6 +31,7 @@ export const products: Product[] = [
     ...getImage('tech-2'),
     category: 'Tech',
     price: 199.00,
+    platform: 'Flipkart',
   },
   {
     id: '3',
@@ -39,6 +41,7 @@ export const products: Product[] = [
     ...getImage('tech-3'),
     category: 'Tech',
     price: 99.95,
+    platform: 'Amazon',
   },
   {
     id: '4',
@@ -48,6 +51,7 @@ export const products: Product[] = [
     ...getImage('home-1'),
     category: 'Home',
     price: 79.50,
+    platform: 'Generic',
   },
   {
     id: '5',
@@ -57,6 +61,7 @@ export const products: Product[] = [
     ...getImage('home-2'),
     category: 'Home',
     price: 249.00,
+    platform: 'Flipkart',
   },
   {
     id: '6',
@@ -66,6 +71,7 @@ export const products: Product[] = [
     ...getImage('home-3'),
     category: 'Home',
     price: 129.99,
+    platform: 'Amazon',
   },
   {
     id: '7',
@@ -75,6 +81,7 @@ export const products: Product[] = [
     ...getImage('fitness-1'),
     category: 'Fitness',
     price: 399.00,
+    platform: 'Generic',
   },
   {
     id: '8',
@@ -84,6 +91,7 @@ export const products: Product[] = [
     ...getImage('fitness-2'),
     category: 'Fitness',
     price: 45.00,
+    platform: 'Amazon',
   },
   {
     id: '9',
@@ -93,5 +101,6 @@ export const products: Product[] = [
     ...getImage('fitness-3'),
     category: 'Fitness',
     price: 89.99,
+    platform: 'Flipkart',
   },
 ];
