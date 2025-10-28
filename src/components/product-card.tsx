@@ -22,8 +22,8 @@ const PlatformLogo = ({ platform }: { platform: Product['platform'] }) => {
         <path d="M574.4 350.191C635.9 350.191 678.4 304.691 678.4 235.191V2.19116H615.4V236.191C615.4 269.191 594.4 288.691 568.4 288.691C542.4 288.691 523.4 269.191 523.4 236.191V2.19116H460.4V235.191C460.4 304.691 502.9 350.191 574.4 350.191Z" fill="#232F3E"/>
         <defs>
         <linearGradient id="paint0_linear_1_2" x1="850.312" y1="170.346" x2="862.624" y2="340.692" gradientUnits="userSpaceOnUse">
-        <stop stop-color="#232F3E"/>
-        <stop offset="1" stop-color="#131A22"/>
+        <stop stopColor="#232F3E"/>
+        <stop offset="1" stopColor="#131A22"/>
         </linearGradient>
         </defs>
       </svg>
